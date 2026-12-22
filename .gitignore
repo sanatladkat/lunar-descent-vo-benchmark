@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.part
+# development-only helpers, not part of the release
+peek.py
+inspect_video.py
+lvo/batch_local.py

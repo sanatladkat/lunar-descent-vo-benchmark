@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Lunar descent visual front-end benchmark: feature detection, tracking and matching under degraded imaging"
+type: software
+authors:
+  - family-names: Ladkat
+    given-names: Sanat
+    email: arsanatladkat@gmail.com
+version: 1.0.0
+date-released: 2026-12-22
+license: MIT
+repository-code: "https://github.com/sanatladkat/lunar-descent-vo-benchmark"
+keywords:
+  - visual odometry
+  - lunar descent
+  - feature detection
+  - KLT tracking
+  - feature matching

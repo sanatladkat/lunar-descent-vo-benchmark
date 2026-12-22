@@ -1,0 +1,10 @@
+# Versions used for the published results (Windows 11, Python 3.11.15, CUDA 12.4).
+# Install torch for your CUDA version from https://pytorch.org first if needed.
+numpy==2.3.5
+scipy==1.17.1
+pandas==3.0.3
+matplotlib==3.10.8
+opencv-python==4.13.0.92
+rasterio==1.4.4
+torch==2.6.0
+kornia==0.8.3
