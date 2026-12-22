@@ -137,4 +137,5 @@ Code: MIT (see `LICENSE`). Third-party models and data keep their own
 licences (see *Inputs*).
 
 Questions and issues: Sanat Ladkat, arsanatladkat@gmail.com, or open an
-issue on the repository.
+issue on the repository. Corresponding author of the paper: Dipti D. Patil,
+dipti.patil@cumminscollege.in.
